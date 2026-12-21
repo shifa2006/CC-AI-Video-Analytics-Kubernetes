@@ -67,7 +67,10 @@ The application follows this processing workflow:
 
 YOLOv8 is used to identify objects in video frames. OpenCV handles frame reading and writing, while FFmpeg performs final video encoding.
 
-<img width="1911" height="977" alt="04_Object_Detection" src="https://github.com/user-attachments/assets/53f88cdd-708c-4d8c-ae4f-dcd19ce7cfd8" />
+<img width="1906" height="916" alt="Screenshot 2026-12-22 003252" src="https://github.com/user-attachments/assets/bdcfd999-d374-4eec-bc81-95f31ec0a374" />
+<img width="1907" height="967" alt="Screenshot 2026-12-22 003311" src="https://github.com/user-attachments/assets/b2ca62c6-bb55-483d-bcdb-4b6dc823a023" />
+<img width="1901" height="933" alt="Screenshot 2026-12-22 003325" src="https://github.com/user-attachments/assets/a30dc646-c8b8-4051-a4e1-37c11576fbb8" />
+
 
 
 ### Processed Video
